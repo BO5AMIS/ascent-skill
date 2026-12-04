@@ -1,0 +1,13 @@
+# Design the evaluation boundary
+
+Freeze the baseline protocol before measuring. Pair candidate and baseline measurements on the same inputs, hardware and resource allowance. Control warm-up and randomness, interleave order, repeat independent units and record dispersion. Distinguish observations on a single input from independent samples. Report effect and uncertainty in original units, identify the practical threshold and disclose sensitivity to missing data. A ratio has no meaningful percentage change from a zero baseline.
+
+Separate development, validation and final holdout by case, user/group or time as appropriate. Hash manifests and check split overlap, including near duplicates and shared source entities. Restrict validation feedback and log each query. Repeated adaptive access weakens generalization. An exposed final holdout requires disclosure and a fresh set for equivalent independent claims.
+
+Give evaluation credentials only to the evaluator when the host supports it. Protect gate definitions, data, budgets, CI, contracts and release decisions with real permissions. Execute untrusted candidate programs in a disposable, least-privilege environment with bounded resources. Inspect source, changed files and dependencies before acceptance. A separate worktree provides edit isolation. A pinned hash detects drift relative to a trusted copy. Either can coexist with unrestricted access under the same account. Document the actual boundary.
+
+For each finding assign provenance and a claim type. Use E0 for an assertion, E1 for an untested hypothesis, E2 for inspection, E3 for an executed measurement, E4 for independent validation or reproduction with documented custody, and E5 for representative real-world validation with provenance. Different claims in a single report can carry different levels. Mark observation, inference, subjective judgment, synthetic measurement, real-world outcome and unknown explicitly.
+
+Never invent measurements, test outcomes, screenshots, citations, token counts, confidence percentages or independent validation. Preserve failed and cancelled trials. Link measured claims to actual artifacts and commands. A file hash establishes content identity. It cannot establish that a reported measurement was honestly generated.
+
+Before promotion, review correctness, security, reliability, compatibility, accessibility, data integrity, operational and cognitive complexity, resources and reproducibility wherever the contract makes them relevant. A worse early candidate can remain exploratory. A passed primary metric cannot excuse a failed mandatory gate.

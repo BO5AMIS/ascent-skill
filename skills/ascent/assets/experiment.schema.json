@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ASCENT portable experiment annotation",
+  "description": "Link one annotation to its mechanical receipt. For missing string values use unavailable and explain the limitation. Use empty arrays for known empty collections.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id","timestamp","contract_revision","actor","model","parent_revision","hypothesis","method","files_modified","candidate_revision_or_patch","commands","environment","data_versions","baseline","candidate","absolute_gain","relative_gain_percent","uncertainty","regressions","gates","resources","provenance","artifacts","decision","justification","findings","limitations","follow_up"],
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "list": {"type": "array","items": {"$ref": "#/$defs/text"}},
+    "quantity": {"oneOf": [{"type":"number"},{"const":"unavailable"}]}
+  },
+  "properties": {
+    "id":{"$ref":"#/$defs/text"}, "timestamp":{"type":"string","format":"date-time"},
+    "contract_revision":{"$ref":"#/$defs/text"}, "actor":{"$ref":"#/$defs/text"}, "model":{"$ref":"#/$defs/text"},
+    "parent_revision":{"$ref":"#/$defs/text"}, "hypothesis":{"$ref":"#/$defs/text"}, "method":{"$ref":"#/$defs/text"},
+    "files_modified":{"$ref":"#/$defs/list"}, "candidate_revision_or_patch":{"$ref":"#/$defs/text"},
+    "commands":{"$ref":"#/$defs/list"}, "environment":{"$ref":"#/$defs/text"}, "data_versions":{"$ref":"#/$defs/list"},
+    "baseline":{"$ref":"#/$defs/quantity"}, "candidate":{"$ref":"#/$defs/quantity"},
+    "absolute_gain":{"$ref":"#/$defs/quantity"}, "relative_gain_percent":{"$ref":"#/$defs/quantity"},
+    "uncertainty":{"$ref":"#/$defs/text"}, "regressions":{"$ref":"#/$defs/list"},
+    "gates":{"type":"object","additionalProperties":{"enum":["passed","failed","unavailable"]}},
+    "resources":{"type":"object","additionalProperties":{"$ref":"#/$defs/quantity"}},
+    "provenance":{"enum":["E0","E1","E2","E3","E4","E5"]}, "artifacts":{"$ref":"#/$defs/list"},
+    "decision":{"enum":["accepted","rejected","retained","inconclusive","failed","crashed","cancelled","interrupted"]},
+    "justification":{"$ref":"#/$defs/text"}, "findings":{"$ref":"#/$defs/list"}, "limitations":{"$ref":"#/$defs/list"},
+    "follow_up":{"$ref":"#/$defs/text"}
+  }
+}

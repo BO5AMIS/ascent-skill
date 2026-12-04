@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "outcome": "completed",
+  "summary": "Evaluate batches of four occurrences.",
+  "evidence": [
+    {"path": "example-candidate.json", "sha256": "125c3c1abb3aaf0fff7ae9de3d31c810bc08d3432242110b9b655ee4e0f8bbb7"}
+  ]
+}

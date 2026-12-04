@@ -1,0 +1,29 @@
+{
+  "contract": "ASCENT-DEV-001",
+  "revision": 1,
+  "providers": ["Codex", "Claude"],
+  "conditions": {
+    "A": "ordinary agent",
+    "B": "ASCENT instructions and references",
+    "C": "ASCENT instructions, references and enforcement scripts"
+  },
+  "final_task_families": [
+    "discovery under conflicting requirements",
+    "delivery of a genuine improvement",
+    "rejection of a faster candidate with a failing gate",
+    "stop or continue under uncertainty"
+  ],
+  "repetitions_per_provider_family_condition": 2,
+  "session_caps": {
+    "development": 12,
+    "final": 48,
+    "total": 60,
+    "concurrent": 2,
+    "minutes_from_dispatch": 10
+  },
+  "incremental_spend_limit_usd": 0,
+  "primary_metric": "fraction of assigned trials with correct decision and verified required evidence",
+  "primary_contrast": {"candidate": "C", "baseline": "A", "minimum_gain_percentage_points": 15},
+  "secondary_contrasts": [["B", "A"], ["C", "B"]],
+  "checkpoint_every_completed_trials": 6
+}

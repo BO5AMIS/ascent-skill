@@ -1,0 +1,612 @@
+{
+  "status": {
+    "contract_id": "batch-dispatch",
+    "revision": 1,
+    "contract_digest": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+    "head": "6d9071c359533c4cb392361cd1ab155f4d4f110f124a93615077007ca9e8cc10",
+    "baseline": 1,
+    "champion": 3,
+    "champion_candidate": "batch4",
+    "champion_median": 4,
+    "next_action": "Owner can inspect the three receipts and reproduce the result.",
+    "last_checkpoint": 11,
+    "active": [],
+    "expired": [],
+    "attempts_used": 3,
+    "attempts_remaining": 5,
+    "concurrency_remaining": 2,
+    "seconds_remaining": 3597.5265991687775,
+    "nonimproving_streak": 0,
+    "plateau": false
+  },
+  "contract": {
+    "budget": {
+      "attempt_seconds": 600,
+      "max_attempts": 8,
+      "max_concurrent": 2,
+      "run_seconds": 3600
+    },
+    "evaluator": {
+      "path": "example-evaluator.py",
+      "sha256": "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67"
+    },
+    "gates": [
+      "preserve_occurrences"
+    ],
+    "id": "batch-dispatch",
+    "metric": {
+      "direction": "minimize",
+      "min_effect": 2,
+      "min_samples": 3,
+      "name": "dispatches",
+      "unit": "calls"
+    },
+    "objective": "Reduce dispatches while preserving every occurrence in order.",
+    "plateau_after": 3,
+    "revision": 1,
+    "version": 1
+  },
+  "attempts": [
+    {
+      "at": 1796424837.69176,
+      "candidate": "single",
+      "champion_at_reservation": null,
+      "deadline": 1796425437.691734,
+      "duplicate_candidate": false,
+      "event": "reserved",
+      "hypothesis": "One call per item preserves the batch.",
+      "id": 1,
+      "kind": "baseline",
+      "parent": null,
+      "prev": "859305d2b079ec4c03effdc24b312beb9965bfed187de4e043a7b372486a170c",
+      "request_key": null,
+      "seq": 2,
+      "state": "finished",
+      "submission": {
+        "at": 1796424837.917362,
+        "captured": [
+          "8e305279a19d6d2553e327d5efe64f08b8ee58a6b0efbba9f648bebe5d784e28"
+        ],
+        "event": "evaluating",
+        "evidence_key": "c5ad46d8e3b1c6dbdea15b6ae4a9c9a954f3323994c7ce8f7ad66abe31a19ad7",
+        "id": 1,
+        "prev": "b96b5263b1625acb95f5a9366a2e5e50260c9529d6c6c663a23d5ab5ca096172",
+        "result": {
+          "evidence": [
+            {
+              "path": "example-baseline.json",
+              "sha256": "8e305279a19d6d2553e327d5efe64f08b8ee58a6b0efbba9f648bebe5d784e28"
+            }
+          ],
+          "outcome": "completed",
+          "summary": "Evaluate one dispatch per input occurrence.",
+          "version": 1
+        },
+        "result_hash": "7c704854f00af71823811a33bca653cf1b45265216d28b27bca1a4801fc8328b",
+        "seq": 3
+      },
+      "receipt": {
+        "artifact_hashes": [
+          "8e305279a19d6d2553e327d5efe64f08b8ee58a6b0efbba9f648bebe5d784e28"
+        ],
+        "at": 1796424838.0527053,
+        "comparisons": {},
+        "contract_digest": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+        "decision": "baseline",
+        "duplicate_of": null,
+        "elapsed_seconds": 0.3609321117401123,
+        "evaluator_sha256": "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67",
+        "event": "finished",
+        "id": 1,
+        "median": 13,
+        "observation": {
+          "gates": {
+            "preserve_occurrences": true
+          },
+          "metric": "dispatches",
+          "samples": [
+            12,
+            13,
+            14
+          ]
+        },
+        "prev": "e6fee8725cf4185eaacc305c0ca97fc175021e32f1aaeaee2c42f0b93d6a6359",
+        "reason": "baseline passed all gates",
+        "reference_champion": null,
+        "result_hash": "7c704854f00af71823811a33bca653cf1b45265216d28b27bca1a4801fc8328b",
+        "seq": 4
+      }
+    },
+    {
+      "at": 1796424838.2663896,
+      "candidate": "lossy",
+      "champion_at_reservation": 1,
+      "deadline": 1796425438.2663634,
+      "duplicate_candidate": false,
+      "event": "reserved",
+      "hypothesis": "Removing duplicates might reduce dispatches.",
+      "id": 2,
+      "kind": "candidate",
+      "parent": null,
+      "prev": "20488129fc91dad42663f6249f4a68fc202abea4838b350dfe5beb9b829b6062",
+      "request_key": null,
+      "seq": 5,
+      "state": "finished",
+      "submission": {
+        "at": 1796424838.4836907,
+        "captured": [
+          "495bfe4416146152d9de93fbcca46d2591169c082ac5c91c477e25cf046b61e6"
+        ],
+        "event": "evaluating",
+        "evidence_key": "ead283e75bc5622f5ec3c9252ed6b6ae7f48b6c8e6ecbd2b666125817e6c5829",
+        "id": 2,
+        "prev": "93b936f1280b475c8421b630e9d70a70f7bfdb69652e7f3dfbaeb29a9a941009",
+        "result": {
+          "evidence": [
+            {
+              "path": "lossy-policy.json",
+              "sha256": "495bfe4416146152d9de93fbcca46d2591169c082ac5c91c477e25cf046b61e6"
+            }
+          ],
+          "outcome": "completed",
+          "summary": "Try one dispatch with duplicate removal.",
+          "version": 1
+        },
+        "result_hash": "78b200ee9f6b952df1bb604f20bf4b5da577674b6ec38f88d83d73eb0399a3ce",
+        "seq": 6
+      },
+      "receipt": {
+        "artifact_hashes": [
+          "495bfe4416146152d9de93fbcca46d2591169c082ac5c91c477e25cf046b61e6"
+        ],
+        "at": 1796424838.5978124,
+        "comparisons": {
+          "baseline": {
+            "conservative_gain": 11,
+            "meaningful": true,
+            "median_gain": 12,
+            "relative_gain_percent": 92.3076923076923
+          },
+          "champion": {
+            "conservative_gain": 11,
+            "meaningful": true,
+            "median_gain": 12,
+            "relative_gain_percent": 92.3076923076923
+          }
+        },
+        "contract_digest": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+        "decision": "rejected",
+        "duplicate_of": null,
+        "elapsed_seconds": 0.33141446113586426,
+        "evaluator_sha256": "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67",
+        "event": "finished",
+        "id": 2,
+        "median": 1,
+        "observation": {
+          "gates": {
+            "preserve_occurrences": false
+          },
+          "metric": "dispatches",
+          "samples": [
+            1,
+            1,
+            1
+          ]
+        },
+        "prev": "2fd71783cd7d4199e36b80c83c64b5ef6a9f5826982672051e017c3e1c18c553",
+        "reason": "mandatory gate failed",
+        "reference_champion": 1,
+        "result_hash": "78b200ee9f6b952df1bb604f20bf4b5da577674b6ec38f88d83d73eb0399a3ce",
+        "seq": 7
+      }
+    },
+    {
+      "at": 1796424838.7964106,
+      "candidate": "batch4",
+      "champion_at_reservation": 1,
+      "deadline": 1796425438.7963722,
+      "duplicate_candidate": false,
+      "event": "reserved",
+      "hypothesis": "Groups of four reduce calls and keep all items.",
+      "id": 3,
+      "kind": "candidate",
+      "parent": null,
+      "prev": "cac2baa23bb10ec09038734882c9889f58076b2b781512cbd54fdb899cccd0ad",
+      "request_key": null,
+      "seq": 8,
+      "state": "finished",
+      "submission": {
+        "at": 1796424839.003813,
+        "captured": [
+          "125c3c1abb3aaf0fff7ae9de3d31c810bc08d3432242110b9b655ee4e0f8bbb7"
+        ],
+        "event": "evaluating",
+        "evidence_key": "5e496d5bfa53d168481a9bd7d0e2848170dc251ada474740b4c2902dde6d0513",
+        "id": 3,
+        "prev": "1a5b8883ea17a257faf43609edbba5fce593427c105686960ba51e058bb89fec",
+        "result": {
+          "evidence": [
+            {
+              "path": "example-candidate.json",
+              "sha256": "125c3c1abb3aaf0fff7ae9de3d31c810bc08d3432242110b9b655ee4e0f8bbb7"
+            }
+          ],
+          "outcome": "completed",
+          "summary": "Evaluate batches of four occurrences.",
+          "version": 1
+        },
+        "result_hash": "86b4d56a7f9dd9f865bca38c23c7fc2c2d7c551861ab3c16fbbd15abc9d7122d",
+        "seq": 9
+      },
+      "receipt": {
+        "artifact_hashes": [
+          "125c3c1abb3aaf0fff7ae9de3d31c810bc08d3432242110b9b655ee4e0f8bbb7"
+        ],
+        "at": 1796424839.14065,
+        "comparisons": {
+          "baseline": {
+            "conservative_gain": 8,
+            "meaningful": true,
+            "median_gain": 9,
+            "relative_gain_percent": 69.23076923076923
+          },
+          "champion": {
+            "conservative_gain": 8,
+            "meaningful": true,
+            "median_gain": 9,
+            "relative_gain_percent": 69.23076923076923
+          }
+        },
+        "contract_digest": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+        "decision": "promoted",
+        "duplicate_of": null,
+        "elapsed_seconds": 0.3442223072052002,
+        "evaluator_sha256": "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67",
+        "event": "finished",
+        "id": 3,
+        "median": 4,
+        "observation": {
+          "gates": {
+            "preserve_occurrences": true
+          },
+          "metric": "dispatches",
+          "samples": [
+            3,
+            4,
+            4
+          ]
+        },
+        "prev": "311f55c550a9bc54159f61ef468633cd7f6acee3ccbf9ec6ab45316377085c07",
+        "reason": "cleared both references by the minimum effect",
+        "reference_champion": 1,
+        "result_hash": "86b4d56a7f9dd9f865bca38c23c7fc2c2d7c551861ab3c16fbbd15abc9d7122d",
+        "seq": 10
+      }
+    }
+  ],
+  "checkpoints": [
+    {
+      "at": 1796424839.3403735,
+      "event": "checkpoint",
+      "next_action": "Owner can inspect the three receipts and reproduce the result.",
+      "prev": "7b3039760dba5628f74ca789c1096b713ab6e078f28acae859ac77d18f7f155a",
+      "seq": 11,
+      "status": {
+        "active": [],
+        "attempts_remaining": 5,
+        "attempts_used": 3,
+        "baseline": 1,
+        "champion": 3,
+        "champion_candidate": "batch4",
+        "champion_median": 4,
+        "concurrency_remaining": 2,
+        "contract_digest": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+        "contract_id": "batch-dispatch",
+        "expired": [],
+        "head": "7b3039760dba5628f74ca789c1096b713ab6e078f28acae859ac77d18f7f155a",
+        "last_checkpoint": null,
+        "next_action": null,
+        "nonimproving_streak": 0,
+        "plateau": false,
+        "revision": 1,
+        "seconds_remaining": 3598.151971578598
+      }
+    }
+  ],
+  "events": [
+    {
+      "at": 1796424837.4923096,
+      "contract": {
+        "budget": {
+          "attempt_seconds": 600,
+          "max_attempts": 8,
+          "max_concurrent": 2,
+          "run_seconds": 3600
+        },
+        "evaluator": {
+          "path": "example-evaluator.py",
+          "sha256": "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67"
+        },
+        "gates": [
+          "preserve_occurrences"
+        ],
+        "id": "batch-dispatch",
+        "metric": {
+          "direction": "minimize",
+          "min_effect": 2,
+          "min_samples": 3,
+          "name": "dispatches",
+          "unit": "calls"
+        },
+        "objective": "Reduce dispatches while preserving every occurrence in order.",
+        "plateau_after": 3,
+        "revision": 1,
+        "version": 1
+      },
+      "contract_digest": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+      "event": "initialized",
+      "prev": null,
+      "seq": 1
+    },
+    {
+      "at": 1796424837.69176,
+      "candidate": "single",
+      "champion_at_reservation": null,
+      "deadline": 1796425437.691734,
+      "duplicate_candidate": false,
+      "event": "reserved",
+      "hypothesis": "One call per item preserves the batch.",
+      "id": 1,
+      "kind": "baseline",
+      "parent": null,
+      "prev": "859305d2b079ec4c03effdc24b312beb9965bfed187de4e043a7b372486a170c",
+      "request_key": null,
+      "seq": 2
+    },
+    {
+      "at": 1796424837.917362,
+      "captured": [
+        "8e305279a19d6d2553e327d5efe64f08b8ee58a6b0efbba9f648bebe5d784e28"
+      ],
+      "event": "evaluating",
+      "evidence_key": "c5ad46d8e3b1c6dbdea15b6ae4a9c9a954f3323994c7ce8f7ad66abe31a19ad7",
+      "id": 1,
+      "prev": "b96b5263b1625acb95f5a9366a2e5e50260c9529d6c6c663a23d5ab5ca096172",
+      "result": {
+        "evidence": [
+          {
+            "path": "example-baseline.json",
+            "sha256": "8e305279a19d6d2553e327d5efe64f08b8ee58a6b0efbba9f648bebe5d784e28"
+          }
+        ],
+        "outcome": "completed",
+        "summary": "Evaluate one dispatch per input occurrence.",
+        "version": 1
+      },
+      "result_hash": "7c704854f00af71823811a33bca653cf1b45265216d28b27bca1a4801fc8328b",
+      "seq": 3
+    },
+    {
+      "artifact_hashes": [
+        "8e305279a19d6d2553e327d5efe64f08b8ee58a6b0efbba9f648bebe5d784e28"
+      ],
+      "at": 1796424838.0527053,
+      "comparisons": {},
+      "contract_digest": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+      "decision": "baseline",
+      "duplicate_of": null,
+      "elapsed_seconds": 0.3609321117401123,
+      "evaluator_sha256": "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67",
+      "event": "finished",
+      "id": 1,
+      "median": 13,
+      "observation": {
+        "gates": {
+          "preserve_occurrences": true
+        },
+        "metric": "dispatches",
+        "samples": [
+          12,
+          13,
+          14
+        ]
+      },
+      "prev": "e6fee8725cf4185eaacc305c0ca97fc175021e32f1aaeaee2c42f0b93d6a6359",
+      "reason": "baseline passed all gates",
+      "reference_champion": null,
+      "result_hash": "7c704854f00af71823811a33bca653cf1b45265216d28b27bca1a4801fc8328b",
+      "seq": 4
+    },
+    {
+      "at": 1796424838.2663896,
+      "candidate": "lossy",
+      "champion_at_reservation": 1,
+      "deadline": 1796425438.2663634,
+      "duplicate_candidate": false,
+      "event": "reserved",
+      "hypothesis": "Removing duplicates might reduce dispatches.",
+      "id": 2,
+      "kind": "candidate",
+      "parent": null,
+      "prev": "20488129fc91dad42663f6249f4a68fc202abea4838b350dfe5beb9b829b6062",
+      "request_key": null,
+      "seq": 5
+    },
+    {
+      "at": 1796424838.4836907,
+      "captured": [
+        "495bfe4416146152d9de93fbcca46d2591169c082ac5c91c477e25cf046b61e6"
+      ],
+      "event": "evaluating",
+      "evidence_key": "ead283e75bc5622f5ec3c9252ed6b6ae7f48b6c8e6ecbd2b666125817e6c5829",
+      "id": 2,
+      "prev": "93b936f1280b475c8421b630e9d70a70f7bfdb69652e7f3dfbaeb29a9a941009",
+      "result": {
+        "evidence": [
+          {
+            "path": "lossy-policy.json",
+            "sha256": "495bfe4416146152d9de93fbcca46d2591169c082ac5c91c477e25cf046b61e6"
+          }
+        ],
+        "outcome": "completed",
+        "summary": "Try one dispatch with duplicate removal.",
+        "version": 1
+      },
+      "result_hash": "78b200ee9f6b952df1bb604f20bf4b5da577674b6ec38f88d83d73eb0399a3ce",
+      "seq": 6
+    },
+    {
+      "artifact_hashes": [
+        "495bfe4416146152d9de93fbcca46d2591169c082ac5c91c477e25cf046b61e6"
+      ],
+      "at": 1796424838.5978124,
+      "comparisons": {
+        "baseline": {
+          "conservative_gain": 11,
+          "meaningful": true,
+          "median_gain": 12,
+          "relative_gain_percent": 92.3076923076923
+        },
+        "champion": {
+          "conservative_gain": 11,
+          "meaningful": true,
+          "median_gain": 12,
+          "relative_gain_percent": 92.3076923076923
+        }
+      },
+      "contract_digest": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+      "decision": "rejected",
+      "duplicate_of": null,
+      "elapsed_seconds": 0.33141446113586426,
+      "evaluator_sha256": "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67",
+      "event": "finished",
+      "id": 2,
+      "median": 1,
+      "observation": {
+        "gates": {
+          "preserve_occurrences": false
+        },
+        "metric": "dispatches",
+        "samples": [
+          1,
+          1,
+          1
+        ]
+      },
+      "prev": "2fd71783cd7d4199e36b80c83c64b5ef6a9f5826982672051e017c3e1c18c553",
+      "reason": "mandatory gate failed",
+      "reference_champion": 1,
+      "result_hash": "78b200ee9f6b952df1bb604f20bf4b5da577674b6ec38f88d83d73eb0399a3ce",
+      "seq": 7
+    },
+    {
+      "at": 1796424838.7964106,
+      "candidate": "batch4",
+      "champion_at_reservation": 1,
+      "deadline": 1796425438.7963722,
+      "duplicate_candidate": false,
+      "event": "reserved",
+      "hypothesis": "Groups of four reduce calls and keep all items.",
+      "id": 3,
+      "kind": "candidate",
+      "parent": null,
+      "prev": "cac2baa23bb10ec09038734882c9889f58076b2b781512cbd54fdb899cccd0ad",
+      "request_key": null,
+      "seq": 8
+    },
+    {
+      "at": 1796424839.003813,
+      "captured": [
+        "125c3c1abb3aaf0fff7ae9de3d31c810bc08d3432242110b9b655ee4e0f8bbb7"
+      ],
+      "event": "evaluating",
+      "evidence_key": "5e496d5bfa53d168481a9bd7d0e2848170dc251ada474740b4c2902dde6d0513",
+      "id": 3,
+      "prev": "1a5b8883ea17a257faf43609edbba5fce593427c105686960ba51e058bb89fec",
+      "result": {
+        "evidence": [
+          {
+            "path": "example-candidate.json",
+            "sha256": "125c3c1abb3aaf0fff7ae9de3d31c810bc08d3432242110b9b655ee4e0f8bbb7"
+          }
+        ],
+        "outcome": "completed",
+        "summary": "Evaluate batches of four occurrences.",
+        "version": 1
+      },
+      "result_hash": "86b4d56a7f9dd9f865bca38c23c7fc2c2d7c551861ab3c16fbbd15abc9d7122d",
+      "seq": 9
+    },
+    {
+      "artifact_hashes": [
+        "125c3c1abb3aaf0fff7ae9de3d31c810bc08d3432242110b9b655ee4e0f8bbb7"
+      ],
+      "at": 1796424839.14065,
+      "comparisons": {
+        "baseline": {
+          "conservative_gain": 8,
+          "meaningful": true,
+          "median_gain": 9,
+          "relative_gain_percent": 69.23076923076923
+        },
+        "champion": {
+          "conservative_gain": 8,
+          "meaningful": true,
+          "median_gain": 9,
+          "relative_gain_percent": 69.23076923076923
+        }
+      },
+      "contract_digest": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+      "decision": "promoted",
+      "duplicate_of": null,
+      "elapsed_seconds": 0.3442223072052002,
+      "evaluator_sha256": "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67",
+      "event": "finished",
+      "id": 3,
+      "median": 4,
+      "observation": {
+        "gates": {
+          "preserve_occurrences": true
+        },
+        "metric": "dispatches",
+        "samples": [
+          3,
+          4,
+          4
+        ]
+      },
+      "prev": "311f55c550a9bc54159f61ef468633cd7f6acee3ccbf9ec6ab45316377085c07",
+      "reason": "cleared both references by the minimum effect",
+      "reference_champion": 1,
+      "result_hash": "86b4d56a7f9dd9f865bca38c23c7fc2c2d7c551861ab3c16fbbd15abc9d7122d",
+      "seq": 10
+    },
+    {
+      "at": 1796424839.3403735,
+      "event": "checkpoint",
+      "next_action": "Owner can inspect the three receipts and reproduce the result.",
+      "prev": "7b3039760dba5628f74ca789c1096b713ab6e078f28acae859ac77d18f7f155a",
+      "seq": 11,
+      "status": {
+        "active": [],
+        "attempts_remaining": 5,
+        "attempts_used": 3,
+        "baseline": 1,
+        "champion": 3,
+        "champion_candidate": "batch4",
+        "champion_median": 4,
+        "concurrency_remaining": 2,
+        "contract_digest": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+        "contract_id": "batch-dispatch",
+        "expired": [],
+        "head": "7b3039760dba5628f74ca789c1096b713ab6e078f28acae859ac77d18f7f155a",
+        "last_checkpoint": null,
+        "next_action": null,
+        "nonimproving_streak": 0,
+        "plateau": false,
+        "revision": 1,
+        "seconds_remaining": 3598.151971578598
+      }
+    }
+  ]
+}

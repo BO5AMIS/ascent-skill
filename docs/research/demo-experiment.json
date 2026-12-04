@@ -1,0 +1,50 @@
+{
+  "id": "batch-dispatch-3",
+  "timestamp": "2026-12-04T22:53:59.140650+00:00",
+  "contract_revision": "908c2b4613c46f39e6340c9904e35f418acc88ab577ec1763fb8a1517c59cfd5",
+  "actor": "offline demo",
+  "model": "unavailable",
+  "parent_revision": "8e305279a19d6d2553e327d5efe64f08b8ee58a6b0efbba9f648bebe5d784e28",
+  "hypothesis": "Groups of four reduce calls and keep all items.",
+  "method": "Replay pinned batching policy evaluator on the three synthetic workloads.",
+  "files_modified": [
+    "example-candidate.json"
+  ],
+  "candidate_revision_or_patch": "125c3c1abb3aaf0fff7ae9de3d31c810bc08d3432242110b9b655ee4e0f8bbb7",
+  "commands": [
+    "python examples/demo.py .ascent/demo"
+  ],
+  "environment": "Windows, Python 3.13.2",
+  "data_versions": [
+    "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67"
+  ],
+  "baseline": 13,
+  "candidate": 4,
+  "absolute_gain": 9,
+  "relative_gain_percent": 69.23076923076923,
+  "uncertainty": "Deterministic samples on input sizes 12, 13 and 14. No population inference.",
+  "regressions": [
+    "All input occurrences preserved in order."
+  ],
+  "gates": {
+    "preserve_occurrences": "passed"
+  },
+  "resources": {
+    "elapsed_seconds": 0.3442223072052002,
+    "tokens": "unavailable"
+  },
+  "provenance": "E3",
+  "artifacts": [
+    "docs/research/demo-receipts.json",
+    "skills/ascent/assets/example-candidate.json"
+  ],
+  "decision": "accepted",
+  "justification": "cleared both references by the minimum effect",
+  "findings": [
+    "Median dispatch count fell from 13 to 4."
+  ],
+  "limitations": [
+    "Synthetic workload, shared-account evaluator."
+  ],
+  "follow_up": "Measure actual latency on representative workloads before a latency claim."
+}

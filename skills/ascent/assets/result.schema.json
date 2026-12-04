@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ASCENT result submission v1",
+  "type": "object", "additionalProperties": false,
+  "required": ["version", "outcome", "summary", "evidence"],
+  "properties": {
+    "version": {"type": "integer", "const": 1},
+    "outcome": {"enum": ["completed", "failed", "cancelled"]},
+    "summary": {"type": "string", "minLength": 1},
+    "evidence": {
+      "type": "array", "uniqueItems": true,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["path", "sha256"],
+        "properties": {
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$", "maxLength": 64}
+        }
+      }
+    }
+  }
+}

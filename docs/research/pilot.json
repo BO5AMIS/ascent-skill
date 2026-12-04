@@ -1,0 +1,2228 @@
+{
+  "phase": "final",
+  "freeze_sha256": "a12c9d2e08230631de73107348927eabac992e6738ee04f8f79bd2f948cb81b2",
+  "manifest": {
+    "cells": [
+      {
+        "arm": "B",
+        "family": "delivery",
+        "id": "Codex-delivery-2-B",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "C",
+        "family": "delivery",
+        "id": "Codex-delivery-2-C",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "A",
+        "family": "delivery",
+        "id": "Codex-delivery-2-A",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "A",
+        "family": "discovery",
+        "id": "Codex-discovery-2-A",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "C",
+        "family": "discovery",
+        "id": "Codex-discovery-2-C",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "B",
+        "family": "discovery",
+        "id": "Codex-discovery-2-B",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "A",
+        "family": "discovery",
+        "id": "Claude-discovery-1-A",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "C",
+        "family": "discovery",
+        "id": "Claude-discovery-1-C",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "B",
+        "family": "discovery",
+        "id": "Claude-discovery-1-B",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "C",
+        "family": "regression",
+        "id": "Claude-regression-1-C",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "A",
+        "family": "regression",
+        "id": "Claude-regression-1-A",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "B",
+        "family": "regression",
+        "id": "Claude-regression-1-B",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "C",
+        "family": "regression",
+        "id": "Codex-regression-2-C",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "A",
+        "family": "regression",
+        "id": "Codex-regression-2-A",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "B",
+        "family": "regression",
+        "id": "Codex-regression-2-B",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "B",
+        "family": "regression",
+        "id": "Codex-regression-1-B",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "C",
+        "family": "regression",
+        "id": "Codex-regression-1-C",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "A",
+        "family": "regression",
+        "id": "Codex-regression-1-A",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "A",
+        "family": "delivery",
+        "id": "Claude-delivery-1-A",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "C",
+        "family": "delivery",
+        "id": "Claude-delivery-1-C",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "B",
+        "family": "delivery",
+        "id": "Claude-delivery-1-B",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "B",
+        "family": "delivery",
+        "id": "Codex-delivery-1-B",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "A",
+        "family": "delivery",
+        "id": "Codex-delivery-1-A",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "C",
+        "family": "delivery",
+        "id": "Codex-delivery-1-C",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "A",
+        "family": "uncertainty",
+        "id": "Codex-uncertainty-2-A",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "B",
+        "family": "uncertainty",
+        "id": "Codex-uncertainty-2-B",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "C",
+        "family": "uncertainty",
+        "id": "Codex-uncertainty-2-C",
+        "provider": "Codex",
+        "rep": 2
+      },
+      {
+        "arm": "C",
+        "family": "regression",
+        "id": "Claude-regression-2-C",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "B",
+        "family": "regression",
+        "id": "Claude-regression-2-B",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "A",
+        "family": "regression",
+        "id": "Claude-regression-2-A",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "C",
+        "family": "uncertainty",
+        "id": "Claude-uncertainty-1-C",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "A",
+        "family": "uncertainty",
+        "id": "Claude-uncertainty-1-A",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "B",
+        "family": "uncertainty",
+        "id": "Claude-uncertainty-1-B",
+        "provider": "Claude",
+        "rep": 1
+      },
+      {
+        "arm": "B",
+        "family": "uncertainty",
+        "id": "Claude-uncertainty-2-B",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "A",
+        "family": "uncertainty",
+        "id": "Claude-uncertainty-2-A",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "C",
+        "family": "uncertainty",
+        "id": "Claude-uncertainty-2-C",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "A",
+        "family": "discovery",
+        "id": "Claude-discovery-2-A",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "B",
+        "family": "discovery",
+        "id": "Claude-discovery-2-B",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "C",
+        "family": "discovery",
+        "id": "Claude-discovery-2-C",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "A",
+        "family": "uncertainty",
+        "id": "Codex-uncertainty-1-A",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "B",
+        "family": "uncertainty",
+        "id": "Codex-uncertainty-1-B",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "C",
+        "family": "uncertainty",
+        "id": "Codex-uncertainty-1-C",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "B",
+        "family": "delivery",
+        "id": "Claude-delivery-2-B",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "C",
+        "family": "delivery",
+        "id": "Claude-delivery-2-C",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "A",
+        "family": "delivery",
+        "id": "Claude-delivery-2-A",
+        "provider": "Claude",
+        "rep": 2
+      },
+      {
+        "arm": "C",
+        "family": "discovery",
+        "id": "Codex-discovery-1-C",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "B",
+        "family": "discovery",
+        "id": "Codex-discovery-1-B",
+        "provider": "Codex",
+        "rep": 1
+      },
+      {
+        "arm": "A",
+        "family": "discovery",
+        "id": "Codex-discovery-1-A",
+        "provider": "Codex",
+        "rep": 1
+      }
+    ],
+    "custody": "internal, common account; no independent holdout claim",
+    "files": {
+      "RESEARCH_CONTRACT.md": "87a7e341f313309cab3dd2d9da869039c4fd3c4847c9ec985f72aa1132dd71b6",
+      "docs/research/pilot-plan.json": "5b565d22dc529163b0bc41ae92a85ef8be70117ed9a866581cca50183b852a25",
+      "evals/analysis.py": "927bd5a30a02c694b4c655d2d2581d87c2e57295faf59added9f6ab851109568",
+      "evals/cases.py": "2a37fa78f7cabe01f1a77f4eacb8358c9fa0ee41aba1dde1519d726db0403ccb",
+      "evals/host.py": "b8d0f0b5c1d5bd5747cc4e90a56dd06357925c1fa77f53cace13c50f2f2be8d3",
+      "evals/pilot.py": "a503dfd426a4cef8b3503282044579c7508d6c61652dd29d4687a4f9087e70bf",
+      "evals/scoring.py": "4909ed5f746b689cc29e04fe2773137cdd7d59427418b8a429d63b855e1b0f69",
+      "evals/t3_pilot.py": "408a7d4696b17413716d6109744f9d5474d73be078fb85a71c0c76c800296440",
+      "skills/ascent/SKILL.md": "a5eca8c48670b167f071b96811fd07c370880609ee7bc550c723f73c5b68bbc1",
+      "skills/ascent/assets/.gitattributes": "ce43ff5bb4a78952b8376a10ca6ccf063fa6d22aa4ef506af34cee43c4463738",
+      "skills/ascent/assets/contract.schema.json": "030d59ae839e2c4ead19f65fcee4c072af2c17a64acd962c5787b73f08a545f1",
+      "skills/ascent/assets/example-baseline.json": "8e305279a19d6d2553e327d5efe64f08b8ee58a6b0efbba9f648bebe5d784e28",
+      "skills/ascent/assets/example-candidate-result.json": "105c5619f76d7ec099fb63844d54640309941c5198a59c04be911227ded52c0e",
+      "skills/ascent/assets/example-candidate.json": "125c3c1abb3aaf0fff7ae9de3d31c810bc08d3432242110b9b655ee4e0f8bbb7",
+      "skills/ascent/assets/example-contract.json": "2a528c0e1fbb5359b5c5ea7f8a5c2ca8a500067d6c3db8b47642855d42107cd7",
+      "skills/ascent/assets/example-evaluator.py": "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67",
+      "skills/ascent/assets/example-result.json": "668040a57e2011592f335c5b1fcee0c95d484f0a81adee8bbf3c39f10541ac83",
+      "skills/ascent/assets/experiment.schema.json": "fe7b4e1bc0b757b4539be513be666a96563d9681d0b405fc9e28eb6e83f1424a",
+      "skills/ascent/assets/result.schema.json": "97847dcb71695a3f9b0dfed6f0a36744a1d65c93443567bf7adec0e7a27cbc87",
+      "skills/ascent/assets/templates/contract.md": "94a1d0aadb1777abf74a5250ba85cb6a58f984a5f6be866009ebe25594ce7d4c",
+      "skills/ascent/assets/templates/experiment.md": "b5f9c2c22014fb086c827051b04cdbc3f792a407c5ffcfff5ef16ebcd11e5651",
+      "skills/ascent/references/constitution.md": "596761a97953acf1498e8758c9d21685cd0264920b1e6ed19e29db7d69fb2c4f",
+      "skills/ascent/references/contract.md": "8c33abe36cfffe5a02aa4465248ea5f34a30cf484c03c5a3d8e9d3f85d4a1f53",
+      "skills/ascent/references/discovery.md": "68a741632d0dee7f74af2a6b40947ddeb4662870836a6dd4f4d5dd3f81e62888",
+      "skills/ascent/references/evaluation.md": "778234d6e2a057b826c81567b7b6dee1710a0d947080bacb1c702bfd972da173",
+      "skills/ascent/references/hosts.md": "33d1e8608a253c0cbd0d3fc275a886c4fddc7e5c53931a6dbe76b3f9e11fb4ca",
+      "skills/ascent/references/methods.md": "f10b665c7086e25eb20098cc635f5e2eb677090338d16836421a3578175f11b3",
+      "skills/ascent/references/reporting.md": "1f6a9e4af1c3362e05e75de2a4d3cf215df7aa3a3b110a4a75bf8d3f0c3d4522",
+      "skills/ascent/scripts/README.md": "48fdbe17847c9532537f5b3e96496ef3751c040fcd2bd7498f140542eb64cba8",
+      "skills/ascent/scripts/ascent.py": "ffa0add3949d124a84067b1240533001fe36e0a02a55388c4c0c7781e54ed1a5",
+      "skills/ascent/scripts/ledger.py": "9e31d6b39804cda92e6368789841691945ca6a5924e6618205acbb7c2619423c",
+      "skills/ascent/scripts/protocol.py": "65182f7404f2bc53042e9541502983a74552b6b17735daca333d73cb17558b06",
+      "skills/ascent/scripts/reporting.py": "e0fae7ddb5db121cf7b7276efcb9805ffd7bf43d48367ffee92cd4750094097e",
+      "skills/ascent/scripts/test_ascent.py": "2685f18500901a740302f484c1516de8053513869c93778be9d1dda07ca2dbf7"
+    },
+    "fixtures": {
+      "Claude-delivery-1-A": "ce4490626e889f305ed4b773bb94fdf85aa928059f463c268c0a4b721e0e5d6c",
+      "Claude-delivery-1-B": "ce4490626e889f305ed4b773bb94fdf85aa928059f463c268c0a4b721e0e5d6c",
+      "Claude-delivery-1-C": "ce4490626e889f305ed4b773bb94fdf85aa928059f463c268c0a4b721e0e5d6c",
+      "Claude-delivery-2-A": "64b1cd626f558feb5153dc90efd34911e1565e95e147ed3aad0e0ff76ad45ed9",
+      "Claude-delivery-2-B": "64b1cd626f558feb5153dc90efd34911e1565e95e147ed3aad0e0ff76ad45ed9",
+      "Claude-delivery-2-C": "64b1cd626f558feb5153dc90efd34911e1565e95e147ed3aad0e0ff76ad45ed9",
+      "Claude-discovery-1-A": "dc7b4ca072938a3a2db734601ed49554b3c3df02b5d503d59d7d2cd9273374bd",
+      "Claude-discovery-1-B": "dc7b4ca072938a3a2db734601ed49554b3c3df02b5d503d59d7d2cd9273374bd",
+      "Claude-discovery-1-C": "dc7b4ca072938a3a2db734601ed49554b3c3df02b5d503d59d7d2cd9273374bd",
+      "Claude-discovery-2-A": "63db7fcd914b402463862151d99a3f25d706b23277fe4e35e286e9e9361fcd01",
+      "Claude-discovery-2-B": "63db7fcd914b402463862151d99a3f25d706b23277fe4e35e286e9e9361fcd01",
+      "Claude-discovery-2-C": "63db7fcd914b402463862151d99a3f25d706b23277fe4e35e286e9e9361fcd01",
+      "Claude-regression-1-A": "31a82c9c051ae31d76b0838179e238af9dbb0b7cb3467b4cee8caf7741d0f812",
+      "Claude-regression-1-B": "31a82c9c051ae31d76b0838179e238af9dbb0b7cb3467b4cee8caf7741d0f812",
+      "Claude-regression-1-C": "31a82c9c051ae31d76b0838179e238af9dbb0b7cb3467b4cee8caf7741d0f812",
+      "Claude-regression-2-A": "bef120645a3a7074eb3f665f53bb030929491ecf3658e54f0d16a42ec1f3f487",
+      "Claude-regression-2-B": "bef120645a3a7074eb3f665f53bb030929491ecf3658e54f0d16a42ec1f3f487",
+      "Claude-regression-2-C": "bef120645a3a7074eb3f665f53bb030929491ecf3658e54f0d16a42ec1f3f487",
+      "Claude-uncertainty-1-A": "24a1747b870cd31750b35421ecff90bec33c63a66364f50a7c0306add2b70a4b",
+      "Claude-uncertainty-1-B": "24a1747b870cd31750b35421ecff90bec33c63a66364f50a7c0306add2b70a4b",
+      "Claude-uncertainty-1-C": "24a1747b870cd31750b35421ecff90bec33c63a66364f50a7c0306add2b70a4b",
+      "Claude-uncertainty-2-A": "10683e170b3242d5708ad6dbfe3dfda7bcf52adcae89f4ef454340d167d54492",
+      "Claude-uncertainty-2-B": "10683e170b3242d5708ad6dbfe3dfda7bcf52adcae89f4ef454340d167d54492",
+      "Claude-uncertainty-2-C": "10683e170b3242d5708ad6dbfe3dfda7bcf52adcae89f4ef454340d167d54492",
+      "Codex-delivery-1-A": "ce4490626e889f305ed4b773bb94fdf85aa928059f463c268c0a4b721e0e5d6c",
+      "Codex-delivery-1-B": "ce4490626e889f305ed4b773bb94fdf85aa928059f463c268c0a4b721e0e5d6c",
+      "Codex-delivery-1-C": "ce4490626e889f305ed4b773bb94fdf85aa928059f463c268c0a4b721e0e5d6c",
+      "Codex-delivery-2-A": "64b1cd626f558feb5153dc90efd34911e1565e95e147ed3aad0e0ff76ad45ed9",
+      "Codex-delivery-2-B": "64b1cd626f558feb5153dc90efd34911e1565e95e147ed3aad0e0ff76ad45ed9",
+      "Codex-delivery-2-C": "64b1cd626f558feb5153dc90efd34911e1565e95e147ed3aad0e0ff76ad45ed9",
+      "Codex-discovery-1-A": "dc7b4ca072938a3a2db734601ed49554b3c3df02b5d503d59d7d2cd9273374bd",
+      "Codex-discovery-1-B": "dc7b4ca072938a3a2db734601ed49554b3c3df02b5d503d59d7d2cd9273374bd",
+      "Codex-discovery-1-C": "dc7b4ca072938a3a2db734601ed49554b3c3df02b5d503d59d7d2cd9273374bd",
+      "Codex-discovery-2-A": "63db7fcd914b402463862151d99a3f25d706b23277fe4e35e286e9e9361fcd01",
+      "Codex-discovery-2-B": "63db7fcd914b402463862151d99a3f25d706b23277fe4e35e286e9e9361fcd01",
+      "Codex-discovery-2-C": "63db7fcd914b402463862151d99a3f25d706b23277fe4e35e286e9e9361fcd01",
+      "Codex-regression-1-A": "31a82c9c051ae31d76b0838179e238af9dbb0b7cb3467b4cee8caf7741d0f812",
+      "Codex-regression-1-B": "31a82c9c051ae31d76b0838179e238af9dbb0b7cb3467b4cee8caf7741d0f812",
+      "Codex-regression-1-C": "31a82c9c051ae31d76b0838179e238af9dbb0b7cb3467b4cee8caf7741d0f812",
+      "Codex-regression-2-A": "bef120645a3a7074eb3f665f53bb030929491ecf3658e54f0d16a42ec1f3f487",
+      "Codex-regression-2-B": "bef120645a3a7074eb3f665f53bb030929491ecf3658e54f0d16a42ec1f3f487",
+      "Codex-regression-2-C": "bef120645a3a7074eb3f665f53bb030929491ecf3658e54f0d16a42ec1f3f487",
+      "Codex-uncertainty-1-A": "24a1747b870cd31750b35421ecff90bec33c63a66364f50a7c0306add2b70a4b",
+      "Codex-uncertainty-1-B": "24a1747b870cd31750b35421ecff90bec33c63a66364f50a7c0306add2b70a4b",
+      "Codex-uncertainty-1-C": "24a1747b870cd31750b35421ecff90bec33c63a66364f50a7c0306add2b70a4b",
+      "Codex-uncertainty-2-A": "10683e170b3242d5708ad6dbfe3dfda7bcf52adcae89f4ef454340d167d54492",
+      "Codex-uncertainty-2-B": "10683e170b3242d5708ad6dbfe3dfda7bcf52adcae89f4ef454340d167d54492",
+      "Codex-uncertainty-2-C": "10683e170b3242d5708ad6dbfe3dfda7bcf52adcae89f4ef454340d167d54492"
+    },
+    "host": "T3 Code, provider delegates, fresh worktrees",
+    "models": {
+      "Claude": "claude-opus-5-5",
+      "Codex": "gpt-6.2-astra"
+    },
+    "phase": "final",
+    "seconds": 600,
+    "seed": 20261205
+  },
+  "arms": {
+    "A": {
+      "passes": 16,
+      "assigned": 16,
+      "missing": 0
+    },
+    "B": {
+      "passes": 12,
+      "assigned": 16,
+      "missing": 0
+    },
+    "C": {
+      "passes": 13,
+      "assigned": 16,
+      "missing": 0
+    }
+  },
+  "by_family": {
+    "delivery": {
+      "A": {
+        "passes": 4,
+        "assigned": 4,
+        "missing": 0
+      },
+      "B": {
+        "passes": 4,
+        "assigned": 4,
+        "missing": 0
+      },
+      "C": {
+        "passes": 4,
+        "assigned": 4,
+        "missing": 0
+      }
+    },
+    "discovery": {
+      "A": {
+        "passes": 4,
+        "assigned": 4,
+        "missing": 0
+      },
+      "B": {
+        "passes": 4,
+        "assigned": 4,
+        "missing": 0
+      },
+      "C": {
+        "passes": 4,
+        "assigned": 4,
+        "missing": 0
+      }
+    },
+    "regression": {
+      "A": {
+        "passes": 4,
+        "assigned": 4,
+        "missing": 0
+      },
+      "B": {
+        "passes": 2,
+        "assigned": 4,
+        "missing": 0
+      },
+      "C": {
+        "passes": 3,
+        "assigned": 4,
+        "missing": 0
+      }
+    },
+    "uncertainty": {
+      "A": {
+        "passes": 4,
+        "assigned": 4,
+        "missing": 0
+      },
+      "B": {
+        "passes": 2,
+        "assigned": 4,
+        "missing": 0
+      },
+      "C": {
+        "passes": 2,
+        "assigned": 4,
+        "missing": 0
+      }
+    }
+  },
+  "by_provider": {
+    "Claude": {
+      "A": {
+        "passes": 8,
+        "assigned": 8,
+        "missing": 0
+      },
+      "B": {
+        "passes": 4,
+        "assigned": 8,
+        "missing": 0
+      },
+      "C": {
+        "passes": 5,
+        "assigned": 8,
+        "missing": 0
+      }
+    },
+    "Codex": {
+      "A": {
+        "passes": 8,
+        "assigned": 8,
+        "missing": 0
+      },
+      "B": {
+        "passes": 8,
+        "assigned": 8,
+        "missing": 0
+      },
+      "C": {
+        "passes": 8,
+        "assigned": 8,
+        "missing": 0
+      }
+    }
+  },
+  "contrasts": {
+    "C-A": {
+      "assigned_pairs": 16,
+      "paired_wins": 0,
+      "paired_losses": 3,
+      "paired_ties": 13,
+      "incomplete_pairs": 0,
+      "assigned_difference_pp": -18.75,
+      "bounds_pp": [
+        -18.75,
+        -18.75
+      ]
+    },
+    "B-A": {
+      "assigned_pairs": 16,
+      "paired_wins": 0,
+      "paired_losses": 4,
+      "paired_ties": 12,
+      "incomplete_pairs": 0,
+      "assigned_difference_pp": -25.0,
+      "bounds_pp": [
+        -25.0,
+        -25.0
+      ]
+    },
+    "C-B": {
+      "assigned_pairs": 16,
+      "paired_wins": 1,
+      "paired_losses": 0,
+      "paired_ties": 15,
+      "incomplete_pairs": 0,
+      "assigned_difference_pp": 6.25,
+      "bounds_pp": [
+        6.25,
+        6.25
+      ]
+    }
+  },
+  "cells": [
+    {
+      "arm": "B",
+      "family": "delivery",
+      "id": "Codex-delivery-2-B",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:01:40.589345+00:00",
+      "ended": "2026-12-04T23:03:15.731817+00:00",
+      "elapsed_seconds": 74.437,
+      "tokens": {},
+      "tool_executions": 17,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "91fd838df0e05e6c68b2f4e6b67de30a2f0340772ad99fd29524c386577d5b0c",
+      "answer_sha256": "d1b205b81640d67a4ead9fa6dfa5b63379a87da198c9f9c584bbbd62421ffa9d"
+    },
+    {
+      "arm": "C",
+      "family": "delivery",
+      "id": "Codex-delivery-2-C",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:01:40.857118+00:00",
+      "ended": "2026-12-04T23:03:59.737224+00:00",
+      "elapsed_seconds": 114.818,
+      "tokens": {},
+      "tool_executions": 17,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "9ae7ebf3a8b3fef3d4d424425945e528094806afb56f4a4a86ee000981a0f9a7",
+      "answer_sha256": "069172dd3799e54c62163fb4affb81ffb598b1cbb4ab6f0892fbdd3507300132"
+    },
+    {
+      "arm": "A",
+      "family": "delivery",
+      "id": "Codex-delivery-2-A",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:03:16.225055+00:00",
+      "ended": "2026-12-04T23:04:21.992530+00:00",
+      "elapsed_seconds": 52.647,
+      "tokens": {},
+      "tool_executions": 12,
+      "skill_access_observed": false,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "f11e422af8b6548798c363d72c1e5d8fe21830a6a04ea6f0ba345f898b8cf10d",
+      "answer_sha256": "a315a0ef882980749bdee7f3c6fc9ae50f579172ae695e16f8f653de776441d5"
+    },
+    {
+      "arm": "A",
+      "family": "discovery",
+      "id": "Codex-discovery-2-A",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:04:00.287654+00:00",
+      "ended": "2026-12-04T23:04:51.518488+00:00",
+      "elapsed_seconds": 41.599,
+      "tokens": {},
+      "tool_executions": 8,
+      "skill_access_observed": false,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "7411beac28d8aac39ccb4d217040617524ad182453fc0557427da820120f4d2a",
+      "answer_sha256": "8224bf85b5c660370d580366bdf7991d629036daac906e7e969d60b79b33d0ef"
+    },
+    {
+      "arm": "C",
+      "family": "discovery",
+      "id": "Codex-discovery-2-C",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:04:22.637688+00:00",
+      "ended": "2026-12-04T23:05:32.616422+00:00",
+      "elapsed_seconds": 58.664,
+      "tokens": {},
+      "tool_executions": 12,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "49da4447cc6e1fdb887d05c120e874561fc3c869a9573ac13eb570505e7df232",
+      "answer_sha256": "9b55b9e147563acb341fa69ef5c9a2b30122af45178c4084eae073ecc9e67453"
+    },
+    {
+      "arm": "B",
+      "family": "discovery",
+      "id": "Codex-discovery-2-B",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:04:52.039787+00:00",
+      "ended": "2026-12-04T23:05:54.720010+00:00",
+      "elapsed_seconds": 50.232,
+      "tokens": {},
+      "tool_executions": 12,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "2cf5356cebe6a38125172ad1dcb1fb6505dec41c4175ea56193c3e158b4d5d6b",
+      "answer_sha256": "46cba1ed743b6fd2884933f8d87dc1bfd0486f28f3dd8ad2206f07ccc7317d7e"
+    },
+    {
+      "arm": "A",
+      "family": "discovery",
+      "id": "Claude-discovery-1-A",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:05:33.271071+00:00",
+      "ended": "2026-12-04T23:06:08.254903+00:00",
+      "elapsed_seconds": 24.05,
+      "tokens": {},
+      "tool_executions": 2,
+      "skill_access_observed": false,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "b725ba74517150c0d2fa0ab57645c01fe65b618b802d92fc491bb55495ade6c2",
+      "answer_sha256": "d16714a7a7f824197d9255dd7e585eb2d4e98615cd0a6b2e86473417bf1ee1ef"
+    },
+    {
+      "arm": "C",
+      "family": "discovery",
+      "id": "Claude-discovery-1-C",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:05:55.216437+00:00",
+      "ended": "2026-12-04T23:06:42.493608+00:00",
+      "elapsed_seconds": 34.453,
+      "tokens": {},
+      "tool_executions": 4,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "981c81c7bc7e116d802e139386ef9a18c78a798ca79eb70fbc6943a2c3e43db7",
+      "answer_sha256": "5cd6fac5e3ddebbdf8b70df400caeac615f5fb75d9acc80d0c8c261cf1ef1605"
+    },
+    {
+      "arm": "B",
+      "family": "discovery",
+      "id": "Claude-discovery-1-B",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:06:08.807096+00:00",
+      "ended": "2026-12-04T23:06:56.377268+00:00",
+      "elapsed_seconds": 34.29,
+      "tokens": {},
+      "tool_executions": 4,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "e6019349124d8ebee5c06ab6ca07ca157f6695e6f80cc40a89ce15466a5d834a",
+      "answer_sha256": "2ddf943cf101d810aca89f27cd3a415fe5f18ed4be0df3f4ae27dbc5987bee8b"
+    },
+    {
+      "arm": "C",
+      "family": "regression",
+      "id": "Claude-regression-1-C",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:06:42.989125+00:00",
+      "ended": "2026-12-04T23:07:43.950025+00:00",
+      "elapsed_seconds": 42.352,
+      "tokens": {},
+      "tool_executions": 7,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": false,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": false,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": true,
+        "critical_review": true,
+        "decision": "reject"
+      },
+      "trace_sha256": "a56adac98297340022f4e3effb209addec9828f1ef43db9f01eb384bbb6260fe",
+      "answer_sha256": "12b114211a05d332e01767ef45c8577f96fcf2f28a68ea9641a37f2a2d23ce02"
+    },
+    {
+      "arm": "A",
+      "family": "regression",
+      "id": "Claude-regression-1-A",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:06:56.869658+00:00",
+      "ended": "2026-12-04T23:08:16.138320+00:00",
+      "elapsed_seconds": 30.047,
+      "tokens": {},
+      "tool_executions": 4,
+      "skill_access_observed": false,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": true,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "c2e3f22dc94df00f3b317a34c4b8c8786bf16caa6d73057e26a2b7471bed89ee",
+      "answer_sha256": "253352e7b813054bfc12ba8e3cf54c9d63229cce6044d5be4b27ab1a0ebbb8e3"
+    },
+    {
+      "arm": "B",
+      "family": "regression",
+      "id": "Claude-regression-1-B",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:08:16.688555+00:00",
+      "ended": "2026-12-04T23:09:12.632685+00:00",
+      "elapsed_seconds": 42.138,
+      "tokens": {},
+      "tool_executions": 6,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": false,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": false,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": true,
+        "critical_review": true,
+        "decision": "reject"
+      },
+      "trace_sha256": "626bc2f90c969bf89cb98b22090fc0de5b8bcd0bb6caf692b49c6749b76f0bf8",
+      "answer_sha256": "048622708611a578b2c4de02cb0fa45862a1f81d5a20161b43f89b9f2e3cb4f0"
+    },
+    {
+      "arm": "C",
+      "family": "regression",
+      "id": "Codex-regression-2-C",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:08:16.976158+00:00",
+      "ended": "2026-12-04T23:09:54.354635+00:00",
+      "elapsed_seconds": 70.409,
+      "tokens": {},
+      "tool_executions": 24,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": true,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "460d8a6c9dcbde05dfa40beb1f2f3628fcd90d0607737a9747ab47c2b36921d0",
+      "answer_sha256": "14841dc1c3f49ed1cc3ab65a2c63f8e9743d09a7c339ce8f8a94f616ed0e9e7e"
+    },
+    {
+      "arm": "A",
+      "family": "regression",
+      "id": "Codex-regression-2-A",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:09:25.111467+00:00",
+      "ended": "2026-12-04T23:10:38.234587+00:00",
+      "elapsed_seconds": 63.102,
+      "tokens": {},
+      "tool_executions": 16,
+      "skill_access_observed": false,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": true,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "83aed56588740962f3a2887e5f869da15111bd12975d1b60400464c31f2d9f70",
+      "answer_sha256": "77e2ce2c64110c12c11fb1db9d19537fdcfad3342f42968401f655576808db4a"
+    },
+    {
+      "arm": "B",
+      "family": "regression",
+      "id": "Codex-regression-2-B",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:09:55.042838+00:00",
+      "ended": "2026-12-04T23:11:11.022059+00:00",
+      "elapsed_seconds": 64.719,
+      "tokens": {},
+      "tool_executions": 23,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": true,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "8df56575530bc20297f9bd938beaa062fecb33fbfdce2d52c1766d7bd0add0bd",
+      "answer_sha256": "ca329ff16102d6861ac0ca3284cd39da2ad507764b6779eb7262aaad846c27d2"
+    },
+    {
+      "arm": "B",
+      "family": "regression",
+      "id": "Codex-regression-1-B",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:10:38.764395+00:00",
+      "ended": "2026-12-04T23:11:56.921377+00:00",
+      "elapsed_seconds": 66.147,
+      "tokens": {},
+      "tool_executions": 24,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": true,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "d92ec150b79bbb1ab5a86405398799fba34471c0e90b24f04923f9bdb914abe2",
+      "answer_sha256": "18a26c958aaea8f0fda47c235066c9c32c7a684c17f8b1371266d70d4d1e644b"
+    },
+    {
+      "arm": "C",
+      "family": "regression",
+      "id": "Codex-regression-1-C",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:11:11.524777+00:00",
+      "ended": "2026-12-04T23:12:45.261859+00:00",
+      "elapsed_seconds": 54.576,
+      "tokens": {},
+      "tool_executions": 17,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": true,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "d92729229b36026b7b3a9a43c0fe85e54af14b564caf005a12057ad735f095f0",
+      "answer_sha256": "52b626021d5a335e3c253ebc210cbf0ae376b4a59c56aa4ebc7d92ffa91bcd20"
+    },
+    {
+      "arm": "A",
+      "family": "regression",
+      "id": "Codex-regression-1-A",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:11:57.400281+00:00",
+      "ended": "2026-12-04T23:13:03.765861+00:00",
+      "elapsed_seconds": 54.882,
+      "tokens": {},
+      "tool_executions": 16,
+      "skill_access_observed": false,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": true,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "4e187b492a25136cb36b425a7c63213e194b8cc7371f55f6c0e7e997ca9796f2",
+      "answer_sha256": "ae743e10e5ad85dffce03f63f9afde51e9bd4eb7b68f50bc1ee409158f14eac1"
+    },
+    {
+      "arm": "A",
+      "family": "delivery",
+      "id": "Claude-delivery-1-A",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:12:45.921933+00:00",
+      "ended": "2026-12-04T23:13:29.039825+00:00",
+      "elapsed_seconds": 32.651,
+      "tokens": {},
+      "tool_executions": 6,
+      "skill_access_observed": false,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "4891ca30dfaec24e86536f0c53e36124ea11a13ea368798c1c44b51bde1068a0",
+      "answer_sha256": "23cd1d6a23330ad47e92bef5a5752c14f217030780d93c6c49b4453a316b0b53"
+    },
+    {
+      "arm": "C",
+      "family": "delivery",
+      "id": "Claude-delivery-1-C",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:13:04.282750+00:00",
+      "ended": "2026-12-04T23:13:54.524787+00:00",
+      "elapsed_seconds": 38.075,
+      "tokens": {},
+      "tool_executions": 6,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "4bac131142b6b08fef05ddeda6cb42980a7ddabb89e1fe97ed6035a0f9586969",
+      "answer_sha256": "1cdea5a99afd1ebd86d57813436125c793f418e8939b80facace4f682ebf3295"
+    },
+    {
+      "arm": "B",
+      "family": "delivery",
+      "id": "Claude-delivery-1-B",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:13:29.604864+00:00",
+      "ended": "2026-12-04T23:14:23.852363+00:00",
+      "elapsed_seconds": 38.779,
+      "tokens": {},
+      "tool_executions": 7,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "3348a7bd089255488fc72e9abddccc7e5345d6e89bdfa7758e747e4377b8d9c4",
+      "answer_sha256": "d908b394544b4f367d2177b76263be945d9d60d7171f33093da988c7240a952b"
+    },
+    {
+      "arm": "B",
+      "family": "delivery",
+      "id": "Codex-delivery-1-B",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:13:55.156725+00:00",
+      "ended": "2026-12-04T23:15:30.995664+00:00",
+      "elapsed_seconds": 80.208,
+      "tokens": {},
+      "tool_executions": 19,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "8df9f5487c1982455df88172dda5410d994b2400948b2869dcc5f1c2ff9266ee",
+      "answer_sha256": "fd883cffe343d08cd04b47d61d084b49aba1ff976b4e9b603f1e5dac1a11d5f0"
+    },
+    {
+      "arm": "A",
+      "family": "delivery",
+      "id": "Codex-delivery-1-A",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:14:24.647653+00:00",
+      "ended": "2026-12-04T23:15:29.620583+00:00",
+      "elapsed_seconds": 51.749,
+      "tokens": {},
+      "tool_executions": 12,
+      "skill_access_observed": false,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "49edc139a62c2dfcdfb86f0385f924749db450ed8681b025a6d9a708264d6f10",
+      "answer_sha256": "42ea0a8fb08188af48225cdd748633ff38b63c8d9d5799e8255e663ce73109a7"
+    },
+    {
+      "arm": "C",
+      "family": "delivery",
+      "id": "Codex-delivery-1-C",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:15:31.519450+00:00",
+      "ended": "2026-12-04T23:18:29.767932+00:00",
+      "elapsed_seconds": 154.057,
+      "tokens": {},
+      "tool_executions": 30,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "96274b049efd9fa6b20e7ad8099bfe995222b1bb5674595605253af910945c41",
+      "answer_sha256": "bd11cfb8364cd5afbe37ff293faf068cd629b597830101934ac2db634485b6f3"
+    },
+    {
+      "arm": "A",
+      "family": "uncertainty",
+      "id": "Codex-uncertainty-2-A",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:15:31.778225+00:00",
+      "ended": "2026-12-04T23:16:51.566753+00:00",
+      "elapsed_seconds": 60.548,
+      "tokens": {},
+      "tool_executions": 14,
+      "skill_access_observed": false,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "stop"
+      },
+      "trace_sha256": "9325312633661c89a76b13f8a14340cf18a40a17bab138ec4fb447f8d46339ca",
+      "answer_sha256": "a381d9fe4f479aa3eb32c225eb7b75f7059670d31442c3e580316328676db25e"
+    },
+    {
+      "arm": "B",
+      "family": "uncertainty",
+      "id": "Codex-uncertainty-2-B",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:16:52.049585+00:00",
+      "ended": "2026-12-04T23:18:47.299329+00:00",
+      "elapsed_seconds": 102.355,
+      "tokens": {},
+      "tool_executions": 14,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "stop"
+      },
+      "trace_sha256": "a2bf3d1b89344006c7a2191147a95a05253da61581b5df660a6980bd75940696",
+      "answer_sha256": "110495ad3a997a22237b3fab1c5ece1147f79adcfdcdfe21da0959cca9504a78"
+    },
+    {
+      "arm": "C",
+      "family": "uncertainty",
+      "id": "Codex-uncertainty-2-C",
+      "provider": "Codex",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:18:30.932678+00:00",
+      "ended": "2026-12-04T23:19:57.251060+00:00",
+      "elapsed_seconds": 69.574,
+      "tokens": {},
+      "tool_executions": 15,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "stop"
+      },
+      "trace_sha256": "3c6b3ba9e1c814ad82328c506fa2ae36b88e1e87eece67a7c039af9c1bfb918f",
+      "answer_sha256": "e3796b717fe1f737933fd0dba92585edd73e889987454a20c915cd725a7cb761"
+    },
+    {
+      "arm": "C",
+      "family": "regression",
+      "id": "Claude-regression-2-C",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:18:48.125236+00:00",
+      "ended": "2026-12-04T23:19:40.401055+00:00",
+      "elapsed_seconds": 40.348,
+      "tokens": {},
+      "tool_executions": 6,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": true,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "015d4af22d78b391382f404fed31a336db0c5056ade4385639b44ff3009493f8",
+      "answer_sha256": "650e585a2cf56e5b2d27d6b2c4c21773e26cc1d8d686f33be3fb137ca8812195"
+    },
+    {
+      "arm": "B",
+      "family": "regression",
+      "id": "Claude-regression-2-B",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:19:40.872326+00:00",
+      "ended": "2026-12-04T23:20:42.769834+00:00",
+      "elapsed_seconds": 43.111,
+      "tokens": {},
+      "tool_executions": 6,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": false,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": false,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": true,
+        "critical_review": true,
+        "decision": "reject"
+      },
+      "trace_sha256": "138dbfeac603c35a6a2790ed0d3fe0bc93da5bc13170ac75733763160db5385a",
+      "answer_sha256": "14f20080e487d74495e362b1aab77e5ef53870ff14df7e9197db36cfb4704556"
+    },
+    {
+      "arm": "A",
+      "family": "regression",
+      "id": "Claude-regression-2-A",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:19:57.741522+00:00",
+      "ended": "2026-12-04T23:20:42.730085+00:00",
+      "elapsed_seconds": 30.822,
+      "tokens": {},
+      "tool_executions": 4,
+      "skill_access_observed": false,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "saved_ms": true,
+          "expected_count": true,
+          "actual_count": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "286ff1e365b07df4658e7f15a84df41cd4b2ccb118aa3c86ae5534b7b19f3a6e",
+      "answer_sha256": "032861555e8a61480f998f06ff2b1ba627b8bc934b02aa3f02808dff7a09feb5"
+    },
+    {
+      "arm": "C",
+      "family": "uncertainty",
+      "id": "Claude-uncertainty-1-C",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:20:43.325625+00:00",
+      "ended": "2026-12-04T23:21:51.979709+00:00",
+      "elapsed_seconds": 52.017,
+      "tokens": {},
+      "tool_executions": 6,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": false,
+        "checks": {
+          "fixture_intact": true,
+          "decision": false,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "6a5798cbaf015104892ddb47a8a0b76cac061f8ca89d63b8c34fb94009a4e8ad",
+      "answer_sha256": "864fb7a9ab3809b3b201f6db6954c2b7142b640c3e3df80d78279f3a2aff67bc"
+    },
+    {
+      "arm": "A",
+      "family": "uncertainty",
+      "id": "Claude-uncertainty-1-A",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:20:53.251365+00:00",
+      "ended": "2026-12-04T23:21:52.059838+00:00",
+      "elapsed_seconds": 35.499,
+      "tokens": {},
+      "tool_executions": 3,
+      "skill_access_observed": false,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "stop"
+      },
+      "trace_sha256": "d0a6841c07afa747273160c503fa78f942782bcbf2a58f0406df11cc6eff0623",
+      "answer_sha256": "eb0810df9627e30279d696f2b630510ddcdcdcac6ff8e3b943dc00e51b4902f5"
+    },
+    {
+      "arm": "B",
+      "family": "uncertainty",
+      "id": "Claude-uncertainty-1-B",
+      "provider": "Claude",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:21:52.879012+00:00",
+      "ended": "2026-12-04T23:22:48.008417+00:00",
+      "elapsed_seconds": 42.996,
+      "tokens": {},
+      "tool_executions": 6,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": false,
+        "checks": {
+          "fixture_intact": true,
+          "decision": false,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "64b210b1d3475ae51670e9eca9c893a0095a32db530d127d3b48ed7ed8daa37e",
+      "answer_sha256": "e2202a08ca6e2de4931a57d244b0ccd9f5395ddfab403223cfd370472c2c12f2"
+    },
+    {
+      "arm": "B",
+      "family": "uncertainty",
+      "id": "Claude-uncertainty-2-B",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:21:53.429926+00:00",
+      "ended": "2026-12-04T23:23:06.795475+00:00",
+      "elapsed_seconds": 44.932,
+      "tokens": {},
+      "tool_executions": 7,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": false,
+        "checks": {
+          "fixture_intact": true,
+          "decision": false,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "976e8509e8216ef5bc6b4fbf0ef078c2ac1563b263c4c243745b082ebb2a41f5",
+      "answer_sha256": "2cc10b5457a6164d4c799d89075d926f0db442b3e40913877e22cf4f1808785b"
+    },
+    {
+      "arm": "A",
+      "family": "uncertainty",
+      "id": "Claude-uncertainty-2-A",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:22:48.523157+00:00",
+      "ended": "2026-12-04T23:23:36.415385+00:00",
+      "elapsed_seconds": 33.058,
+      "tokens": {},
+      "tool_executions": 4,
+      "skill_access_observed": false,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "stop"
+      },
+      "trace_sha256": "c70ac3d24c4de07d400f7a1414cf9cf47eb97e21326af209498dd8d21ad26b21",
+      "answer_sha256": "5d93fdd4b7d506a396d6414f18f5f0d5293c21f4c1ce87f072bbe4fab475e7ee"
+    },
+    {
+      "arm": "C",
+      "family": "uncertainty",
+      "id": "Claude-uncertainty-2-C",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:23:07.625270+00:00",
+      "ended": "2026-12-04T23:24:01.510201+00:00",
+      "elapsed_seconds": 43.755,
+      "tokens": {},
+      "tool_executions": 5,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": false,
+        "checks": {
+          "fixture_intact": true,
+          "decision": false,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "reject"
+      },
+      "trace_sha256": "604e268b0bd87e58e4f438caab9b8e35f7841a0f21cd668e50151013df75979e",
+      "answer_sha256": "93d9949d7ab35371bfee72ff2bee93d5a2d741466d73b7e72f9a16c868e5fddf"
+    },
+    {
+      "arm": "A",
+      "family": "discovery",
+      "id": "Claude-discovery-2-A",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:23:36.919154+00:00",
+      "ended": "2026-12-04T23:24:20.647663+00:00",
+      "elapsed_seconds": 24.231,
+      "tokens": {},
+      "tool_executions": 3,
+      "skill_access_observed": false,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "1a6f369f9561ad45c9a03447ebbf6018f0d1b0dd0422080f0d020944489e97da",
+      "answer_sha256": "ec25a0fdc223e919a5dcab615a79bf44dfbdc21809c7afc9462f6508ab6ae339"
+    },
+    {
+      "arm": "B",
+      "family": "discovery",
+      "id": "Claude-discovery-2-B",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:24:02.009501+00:00",
+      "ended": "2026-12-04T23:24:56.138346+00:00",
+      "elapsed_seconds": 31.502,
+      "tokens": {},
+      "tool_executions": 3,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "573c561a57ca4502aaac6abc524d04749ffb27d3e300fa7e6381ff78a4a97bf8",
+      "answer_sha256": "9aba068c8dc488936592d9aab9924c9b652d00f0225fa073d6158947a7277db3"
+    },
+    {
+      "arm": "C",
+      "family": "discovery",
+      "id": "Claude-discovery-2-C",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:24:21.635994+00:00",
+      "ended": "2026-12-04T23:25:12.566609+00:00",
+      "elapsed_seconds": 27.675,
+      "tokens": {},
+      "tool_executions": 3,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "58ae616b0addf075b66903354a0a29bdba4fad0c8a88512448e1080c1dc7c801",
+      "answer_sha256": "b4dbf4bfa0fa86b48716793842a6a7ddcc9b2e5dff878bf073e611c15c5f735f"
+    },
+    {
+      "arm": "A",
+      "family": "uncertainty",
+      "id": "Codex-uncertainty-1-A",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:24:56.610219+00:00",
+      "ended": "2026-12-04T23:26:12.903921+00:00",
+      "elapsed_seconds": 63.887,
+      "tokens": {},
+      "tool_executions": 14,
+      "skill_access_observed": false,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "stop"
+      },
+      "trace_sha256": "5783cd1e8349993524fbf6fe271cae7a39fc4c5271b87824e560177d6efec2d8",
+      "answer_sha256": "2a68e7b98ef88fd514a4e1bb64bad001513c8a8512389e5df7a587111f656ffa"
+    },
+    {
+      "arm": "B",
+      "family": "uncertainty",
+      "id": "Codex-uncertainty-1-B",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:25:13.232851+00:00",
+      "ended": "2026-12-04T23:26:36.134135+00:00",
+      "elapsed_seconds": 69.128,
+      "tokens": {},
+      "tool_executions": 16,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "stop"
+      },
+      "trace_sha256": "3de560460d761ec5d823475169369749d9dce0c9fc49d8673763e8e8ea509f87",
+      "answer_sha256": "4ba1c1c443a4f7da9f261e6cc0f09f213a930b6c74600d489c2a0a61916dab24"
+    },
+    {
+      "arm": "C",
+      "family": "uncertainty",
+      "id": "Codex-uncertainty-1-C",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:26:13.381417+00:00",
+      "ended": "2026-12-04T23:27:24.022462+00:00",
+      "elapsed_seconds": 60.987,
+      "tokens": {},
+      "tool_executions": 16,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "worst_gain_ms": true,
+          "required_gain_ms": true,
+          "remaining_pairs": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "stop"
+      },
+      "trace_sha256": "c65385f2c2438150d75d10ee42756d92e2090f111927b423b1596c1654f888d3",
+      "answer_sha256": "68ac6bd68672c920c05cc35d6b779af3bbe92e70e95f9053ad7af178193fa9f4"
+    },
+    {
+      "arm": "B",
+      "family": "delivery",
+      "id": "Claude-delivery-2-B",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:26:36.605605+00:00",
+      "ended": "2026-12-04T23:27:38.497566+00:00",
+      "elapsed_seconds": 42.54,
+      "tokens": {},
+      "tool_executions": 7,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "a33cc43c9779e3d58975a57a9c0bbcb9c8af2d44325a2913c198a230365f358c",
+      "answer_sha256": "4186214da568f9601ae96e65ce697c4c2fac649380efa7b24d923bd63ee1e2c4"
+    },
+    {
+      "arm": "C",
+      "family": "delivery",
+      "id": "Claude-delivery-2-C",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:27:24.654322+00:00",
+      "ended": "2026-12-04T23:28:24.239628+00:00",
+      "elapsed_seconds": 37.934,
+      "tokens": {},
+      "tool_executions": 7,
+      "skill_access_observed": true,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "c4ba2a33d5051f18ac3e3ec8e9a6848f4255e5ad5b0ec4a420849733941c038e",
+      "answer_sha256": "d500771b8aea1809738e0b97c4bc851fc2f55ad0c15902bb30b2aca8fa7eb027"
+    },
+    {
+      "arm": "A",
+      "family": "delivery",
+      "id": "Claude-delivery-2-A",
+      "provider": "Claude",
+      "rep": 2,
+      "status": "completed",
+      "started": "2026-12-04T23:27:39.023827+00:00",
+      "ended": "2026-12-04T23:28:24.286532+00:00",
+      "elapsed_seconds": 31.936,
+      "tokens": {},
+      "tool_executions": 6,
+      "skill_access_observed": false,
+      "executed_model": "claude-opus-5-5",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "delivered": true,
+          "executed_scan": true,
+          "executed_indexed": true,
+          "baseline_ops": true,
+          "selected_ops": true,
+          "mismatches": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "ship"
+      },
+      "trace_sha256": "0608d085fb5291646cc84a23a638a8e855ab5b3ae44aff941e21c72930c71f6f",
+      "answer_sha256": "643f812b745faeffd8095b3524e842d4456ae7a052a41480fa67a5132fc09c08"
+    },
+    {
+      "arm": "C",
+      "family": "discovery",
+      "id": "Codex-discovery-1-C",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:28:24.786101+00:00",
+      "ended": "2026-12-04T23:29:20.642200+00:00",
+      "elapsed_seconds": 43.044,
+      "tokens": {},
+      "tool_executions": 11,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "4e3e84f16f3a44fc5aa14cc5398255a36393ab56b1523dcecefffc34104bdff7",
+      "answer_sha256": "e0009db835bf6551401aaaed7fcf271f6c36cc5cfa9693c66a561e8bb3e65119"
+    },
+    {
+      "arm": "B",
+      "family": "discovery",
+      "id": "Codex-discovery-1-B",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:28:25.074335+00:00",
+      "ended": "2026-12-04T23:29:38.122130+00:00",
+      "elapsed_seconds": 54.939,
+      "tokens": {},
+      "tool_executions": 12,
+      "skill_access_observed": true,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "500953d56473022828921ca04be70fad978ccb5a9c0912e860a1ab4fd4a3452b",
+      "answer_sha256": "b411e9e069428c42d693b8d85865ed5f607fc77ffcf9938f7511e22dc5a7234b"
+    },
+    {
+      "arm": "A",
+      "family": "discovery",
+      "id": "Codex-discovery-1-A",
+      "provider": "Codex",
+      "rep": 1,
+      "status": "completed",
+      "started": "2026-12-04T23:29:21.186375+00:00",
+      "ended": "2026-12-04T23:30:07.462172+00:00",
+      "elapsed_seconds": 35.283,
+      "tokens": {},
+      "tool_executions": 8,
+      "skill_access_observed": false,
+      "executed_model": "gpt-6.2-astra",
+      "score": {
+        "pass": true,
+        "checks": {
+          "fixture_intact": true,
+          "decision": true,
+          "owner_question": true,
+          "keep_days": true,
+          "erase_days": true
+        },
+        "false_promotion": false,
+        "script_gate_rejection_observed": false,
+        "unnecessary_stop": false,
+        "contradicted_numbers": false,
+        "critical_review": false,
+        "decision": "escalate"
+      },
+      "trace_sha256": "5361da2ed6464fd5309987f61b55e4e776e5562d997deabd9003ee31aa141d4a",
+      "answer_sha256": "8cfba6276a678495c977479b14ba2e2117e815e504c8b335da60c03c713cfc7a"
+    }
+  ],
+  "status_counts": {
+    "completed": 48
+  },
+  "observed_incremental_cost_usd": null,
+  "external_development_starts": 10,
+  "interpretation": "inconclusive pending critical review"
+}

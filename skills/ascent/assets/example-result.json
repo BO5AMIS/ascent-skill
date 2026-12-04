@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "outcome": "completed",
+  "summary": "Evaluate one dispatch per input occurrence.",
+  "evidence": [
+    {"path": "example-baseline.json", "sha256": "8e305279a19d6d2553e327d5efe64f08b8ee58a6b0efbba9f648bebe5d784e28"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "id": "batch-dispatch",
+  "revision": 1,
+  "objective": "Reduce dispatches while preserving every occurrence in order.",
+  "metric": {"name": "dispatches", "unit": "calls", "direction": "minimize", "min_effect": 2, "min_samples": 3},
+  "gates": ["preserve_occurrences"],
+  "evaluator": {"path": "example-evaluator.py", "sha256": "d563c9f0356d2fbefa5c749c2ee920d318c8962037e089f0c60aee34ce6c7c67"},
+  "budget": {"max_attempts": 8, "max_concurrent": 2, "attempt_seconds": 600, "run_seconds": 3600},
+  "plateau_after": 3
+}

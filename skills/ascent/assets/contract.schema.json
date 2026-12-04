@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ASCENT local research contract v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "id", "revision", "objective", "metric", "gates", "evaluator", "budget", "plateau_after"],
+  "properties": {
+    "version": {"const": 1, "type": "integer"},
+    "id": {"type": "string", "minLength": 1},
+    "revision": {"type": "integer", "minimum": 1},
+    "objective": {"type": "string", "minLength": 1},
+    "metric": {
+      "type": "object", "additionalProperties": false,
+      "required": ["name", "unit", "direction", "min_effect", "min_samples"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "unit": {"type": "string", "minLength": 1},
+        "direction": {"enum": ["minimize", "maximize"]},
+        "min_effect": {"type": "number", "exclusiveMinimum": 0},
+        "min_samples": {"type": "integer", "minimum": 2}
+      }
+    },
+    "gates": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "evaluator": {
+      "type": "object", "additionalProperties": false, "required": ["path", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$", "maxLength": 64}
+      }
+    },
+    "budget": {
+      "type": "object", "additionalProperties": false,
+      "required": ["max_attempts", "max_concurrent", "attempt_seconds", "run_seconds"],
+      "properties": {
+        "max_attempts": {"type": "integer", "minimum": 1},
+        "max_concurrent": {"type": "integer", "minimum": 1},
+        "attempt_seconds": {"type": "integer", "minimum": 1},
+        "run_seconds": {"type": "integer", "minimum": 1}
+      }
+    },
+    "plateau_after": {"type": "integer", "minimum": 1}
+  }
+}
